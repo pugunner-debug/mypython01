@@ -1,0 +1,12 @@
+# คำสั่งรับคำข้อความจากแป้นพิมพ์โดยผู้ใข้งาน input()
+# ตัวแปร verible คือ ชื่อที่ Dev. ตั้งขึ้นเองเอาไว้เก็บข้อมูลในโปรแกรม
+fullname = input('ป้อนชื่อ : ')
+yearborn = input('ป้อนปีเกิด พ.ศ. : ')
+salary = input('ป้อนปีเงินเดือน : ')
+print('------------------')
+print(f'ยินดีต้อนรับคุณ {fullname}')
+print(f'คุณเกิดปี พ.ศ. {yearborn}')
+print(f'ตอนนี้คุณอายุ {2568 - int(yearborn)}')
+print(f'คุณได้รับเงินเดือน {salary} บาท')
+print(f'คุณเสียภาษี {float(salary) * 7 / 100} บาท')
+print(f'{(float(salary) * 0.07):,.4f}')
